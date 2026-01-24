@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Colab / OS junk
+.ipynb_checkpoints/
+.DS_Store
+
+# Outputs that should NOT go to GitHub
+runs/
+reports/
+*.joblib
+
+# Optional: if you have any temporary zips
+*.zip
